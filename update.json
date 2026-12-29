@@ -1,0 +1,8 @@
+{
+  "versionCode": 6,
+  "versionName": "3.1.0",
+  "apkUrl": "https://github.com/abhipatrik/the-word-releases/releases/download/v3.1.0/The-Word-v3.1.0-final.apk",
+  "sha256": "049877cc5b5f427dfa3f3ded8dbd3f2d950d941e0e9c4f7deb2fee1598c633b5",
+  "releaseNotes": "Pixel-exact polish from device screenshots: unified Newsreader font across the entire app, fixed bottom nav/swatch/reader action bar centering, fixed single-line horizontally scrollable filter pills, fixed status bar & cutout insets on all screens, opaque reader action bar, cleaner card stripes & watermark opacity, and silky GPU-accelerated circular reveal & reverse theme transitions.",
+  "forceUpdate": false
+}
