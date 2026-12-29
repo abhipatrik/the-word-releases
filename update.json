@@ -1,8 +1,8 @@
 {
-  "versionCode": 8,
-  "versionName": "3.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.3.0-final.apk",
-  "sha256": "b70f2bf119cd343c24acce394e614528b85625a316931981360a414150bfbbae",
-  "releaseNotes": "12 complete 66-book offline Bibles (373,173 verified verses): KJV, BBE, BSB, WEB, ASV, YLT, DBY, RV, WBT, UKJV, ACV & Hindi IRV (2019, CC BY-SA 4.0) with grouped Bible Library picker, live Verse of the Day & Preview switching, and Hindi TTS. Plus background GitHub push update notifications, real-time foreground download progress with Cancel & direct Install from notification, and in-app What's New release notes.",
+  "versionCode": 9,
+  "versionName": "3.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.4.0-final.apk",
+  "sha256": "1878cf87351fdda5c1437446440d22ab63d93a96dd6cd4296dcea874895014ca",
+  "releaseNotes": "Bundled Tiro Devanagari Hindi (Regular & Italic, SIL OFL) editorial book-serif font — applied strictly when Hindi IRV (HI) is selected (across Reader verses, Note quote preview, Home Verse of the Day, Continue Reading, Search snippets & Appearance Live Preview). All English Bibles and app UI remain pure Newsreader.",
   "forceUpdate": false
 }
