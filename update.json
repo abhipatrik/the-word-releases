@@ -1,8 +1,8 @@
 {
-  "versionCode": 7,
-  "versionName": "3.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.2.0-final.apk",
-  "sha256": "ef2f14790073f08d3fc538f75f46949c6ebfcd1b027980b55fd17892a80315a1",
-  "releaseNotes": "Telegram-style edge-to-edge Dark <-> Light circular reveal and reverse transition (single GPU BitmapShader drawCircle, zero lag, transparent status & gesture bars, synchronized scroll & no entrance flash) + fixed book/chapter opening so titles like Genesis always open cleanly at the very top of the screen.",
+  "versionCode": 8,
+  "versionName": "3.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.3.0-final.apk",
+  "sha256": "b70f2bf119cd343c24acce394e614528b85625a316931981360a414150bfbbae",
+  "releaseNotes": "12 complete 66-book offline Bibles (373,173 verified verses): KJV, BBE, BSB, WEB, ASV, YLT, DBY, RV, WBT, UKJV, ACV & Hindi IRV (2019, CC BY-SA 4.0) with grouped Bible Library picker, live Verse of the Day & Preview switching, and Hindi TTS. Plus background GitHub push update notifications, real-time foreground download progress with Cancel & direct Install from notification, and in-app What's New release notes.",
   "forceUpdate": false
 }
