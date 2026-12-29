@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "3.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.4.0-final.apk",
-  "sha256": "1878cf87351fdda5c1437446440d22ab63d93a96dd6cd4296dcea874895014ca",
-  "releaseNotes": "Bundled Tiro Devanagari Hindi (Regular & Italic, SIL OFL) editorial book-serif font — applied strictly when Hindi IRV (HI) is selected (across Reader verses, Note quote preview, Home Verse of the Day, Continue Reading, Search snippets & Appearance Live Preview). All English Bibles and app UI remain pure Newsreader.",
+  "versionCode": 10,
+  "versionName": "3.5.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.5.0-final.apk",
+  "sha256": "f4a8ef07fb5668a1555b9ddcb60fa452b568283f6eefff25dd5c2e248ad9bba9",
+  "releaseNotes": "Fixed top clipping on selected accent swatch rings; removed NIV import option and extra Public Domain/CC0 labels; renamed Profile tab to Settings; added Daily Verse of the Day 9:00 AM permanent notification (auto-updates on date change, opens Verse of the Day on tap); added Verse-to-Image Studio with smart word selection, custom verse/photo support, Hindi Tiro Devanagari auto-font, and top-right © Patrik & Son's watermark.",
   "forceUpdate": false
 }
