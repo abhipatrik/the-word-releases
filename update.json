@@ -1,8 +1,8 @@
 {
-  "versionCode": 6,
-  "versionName": "3.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.1.0-final.apk",
-  "sha256": "049877cc5b5f427dfa3f3ded8dbd3f2d950d941e0e9c4f7deb2fee1598c633b5",
-  "releaseNotes": "Pixel-exact polish from device screenshots: unified Newsreader font across the entire app, fixed bottom nav/swatch/reader action bar centering, fixed single-line horizontally scrollable filter pills, fixed status bar & cutout insets on all screens, opaque reader action bar, cleaner card stripes & watermark opacity, and silky GPU-accelerated circular reveal & reverse theme transitions.",
+  "versionCode": 7,
+  "versionName": "3.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.2.0-final.apk",
+  "sha256": "ef2f14790073f08d3fc538f75f46949c6ebfcd1b027980b55fd17892a80315a1",
+  "releaseNotes": "Telegram-style edge-to-edge Dark <-> Light circular reveal and reverse transition (single GPU BitmapShader drawCircle, zero lag, transparent status & gesture bars, synchronized scroll & no entrance flash) + fixed book/chapter opening so titles like Genesis always open cleanly at the very top of the screen.",
   "forceUpdate": false
 }
