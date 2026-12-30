@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "3.6.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.6.0-final.apk",
-  "sha256": "9907344b7f18956056eea2312936f9460524d26d786a0c77e0fe0568a4c7052a",
-  "releaseNotes": "Replaced all search bars (Home & Library) with the smooth squircle-to-card expanding search micro-interaction inspired by Ronas IT's Search Animation Shot: tactile press dip, left-slide and rightward spread with high-contrast color inversion (obsidian ↔ white / ivory ↔ dark), unified elevated dropdown card with hairline divider, smooth X ↔ ^ vector stroke morph, staggered results cascade, matched-text highlighting, and Back-button collapse.",
+  "versionCode": 12,
+  "versionName": "3.7.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.7.0-final.apk",
+  "sha256": "9ea330ed0b1bd6696f0bff6b3ef042c5a6655f332b6a2808a8d57f57efa5955e",
+  "releaseNotes": "Moved both Home and Library search icons cleanly into the top-right header (aligned with the Moon/Sun toggle). Tapping sweeps the search bar smoothly leftward across the full header width, hiding header titles and icons cleanly behind it while inverting colors, revealing the unified dropdown card with X ↔ ^ morph, and reclaiming extra vertical space.",
   "forceUpdate": false
 }
