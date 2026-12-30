@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "3.7.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.7.0-final.apk",
-  "sha256": "9ea330ed0b1bd6696f0bff6b3ef042c5a6655f332b6a2808a8d57f57efa5955e",
-  "releaseNotes": "Moved both Home and Library search icons cleanly into the top-right header (aligned with the Moon/Sun toggle). Tapping sweeps the search bar smoothly leftward across the full header width, hiding header titles and icons cleanly behind it while inverting colors, revealing the unified dropdown card with X ↔ ^ morph, and reclaiming extra vertical space.",
+  "versionCode": 13,
+  "versionName": "3.8.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.8.0-final.apk",
+  "sha256": "557827540650ec9e112e6ab9c404117b97c3d63353472a96408f77a106d4bc80",
+  "releaseNotes": "Accent-matched search icons, shorter update alerts, grouped Bible version list (no pills), and cleaner UI text.",
   "forceUpdate": false
 }
