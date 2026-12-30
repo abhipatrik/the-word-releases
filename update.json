@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "3.8.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.8.0-final.apk",
-  "sha256": "557827540650ec9e112e6ab9c404117b97c3d63353472a96408f77a106d4bc80",
-  "releaseNotes": "Accent-matched search icons, shorter update alerts, grouped Bible version list (no pills), and cleaner UI text.",
+  "versionCode": 14,
+  "versionName": "3.9.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v3.9.0-final.apk",
+  "sha256": "7a31af9326d391492232c031f18b82fed898c1b1b97f382adc4f53c326c2bd98",
+  "releaseNotes": "Minimal update notifications (% downloaded only, auto-retry & resume), daily verse once per day at 9 AM, and Reader options moved top-right.",
   "forceUpdate": false
 }
