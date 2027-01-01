@@ -1,8 +1,8 @@
 {
-  "versionCode": 22,
-  "versionName": "5.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.2.0-final.apk",
-  "sha256": "b4e61126b7d0ed6e9cf7612ead0c5a1acfecde75d64ea6c3919a8d9c3769a47c",
+  "versionCode": 23,
+  "versionName": "5.3.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.3.0-final.apk",
+  "sha256": "5412ba093283af0655b4ac176008b2d0d06585605c45953d756a1842f01a353c",
   "sizeBytes": 23905725,
-  "releaseNotes": "A precision refinement bringing calmer glass clarity, expressive artwork motifs, and smoother everyday controls.\n\n- Pure Floating Glass & True Shadow: Removed all white glow rings and press flashes from the navigation capsule, added a silky multi-layer pill drop shadow, and clipped every edge strictly to a rounded pill profile.\n- Matching Reader Verse Bar & Female Voices: Rebuilt the verse selection tray in the same floating glass style above the compact bar, prioritized natural female neural voices with a live in-app Voice Picker, and added a shortcut to install HD voices.\n- Circular Search Icon & Fluid Accordions: Restored a true circular resting search button matching the theme toggle, and upgraded Library book expansion to a smooth frame-synced accordion.\n- Focused Reminder Popup & 25 Designer Motifs: Moved the time wheel into a clean popup with a Done button, removed Preview Alert, extended the cold-start emblem reveal to 2.7 seconds, and added botanical, floral, celestial, and architectural line-art designs to Verse Image Studio."
+  "releaseNotes": "Stripped away every visual distraction for ultra-clean floating surfaces, smoother reveals, and automatic speech detection.\n\n- Shadowless Navigation Bars: Removed drop shadows, touch shadows, and inner press darkening across every floating capsule for crisp, pure translucency.\n- Clean Reader Controls & Auto-Language Narration: Verse selection now opens directly on the first action, extra narration voice buttons were removed, and reading automatically detects the passage script and language.\n- Clean Book Accordions & 1.7s Opening: Eliminated the dark ripple flash during Library book expansion and tuned the cold-start emblem reveal to a crisp 1.7 seconds."
 }
