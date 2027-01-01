@@ -1,8 +1,8 @@
 {
-  "versionCode": 18,
-  "versionName": "4.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v4.2.0-final.apk",
-  "sha256": "a743b8e2164a9601f77bf4486e0f0023903d91f9903754666d21c7db2e1874e5",
-  "sizeBytes": 23877053,
-  "releaseNotes": "Full native port of LastWave v6.0.0 LiquidBottomTabs: live GPU backdrop blur & vibrancy, real AGSL lens refraction & 7-path chromatic aberration, magnified 1.2x accent-tinted droplet icons, inner shadow, 45-degree specular rim lighting, interactive touch glow, and exact DampedDragAnimation 5-spring physics."
+  "versionCode": 19,
+  "versionName": "5.0.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.0.0-final.apk",
+  "sha256": "2f5b0af72ebd0b37741eabd2675b6c38eafa711f69d9ecfe189b3b731c40a20d",
+  "sizeBytes": 23893437,
+  "releaseNotes": "Final public release. Luminous glass surfaces and responsive spring feel now flow across cards, buttons, reader controls, switches, and sheets. Both theme switches now honor deliberate touch: tap to gently veil the screen and prompt, or hold and draw halfway across in any direction to pour a living wave into the new theme. Settings now opens a serene half-height Features sheet with Privacy First, a colophon by Abhishek Patrik, and What's New tucked neatly at the top right."
 }
