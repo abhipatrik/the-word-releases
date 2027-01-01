@@ -1,8 +1,8 @@
 {
-  "versionCode": 21,
-  "versionName": "5.1.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.1.0-final.apk",
-  "sha256": "8eaacba2b8de1c9922e5339d7f840579d3788aba3587adb6086fa7fd86b96957",
-  "sizeBytes": 23897533,
-  "releaseNotes": "A deep polish pass focused on quieter focus, tactile grace, and effortless motion.\n\n- Animated Opening & Seamless Transitions: Cold launches now open with a composed emblem-to-wordmark reveal, filter pills smoothly glide cards into place without flicker, and progress bars remain steady through theme changes.\n- Compact Reader Capsule & Natural Narration: Moved typography, Play/Pause, and translation into a slim three-icon floating bar with a cleaner verse selection tray above it and warmer, breath-paced voice narration using the finest local voice on your device.\n- Navigation Bar Refinement: Active-only labels, softer reflections, a lifted subtle shadow, continuous horizontal scrubbing even above the bar, instant dark-theme backdrop softening, and circular resting search buttons.\n- Custom Reminder Time & Textured Verse Art: Set your Daily Verse hour with a non-looping vertical wheel picker, enjoy quieter notification copy, richer tactile haptics, and five minimal paper and light textures inside Verse Image Studio."
+  "versionCode": 22,
+  "versionName": "5.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.2.0-final.apk",
+  "sha256": "b4e61126b7d0ed6e9cf7612ead0c5a1acfecde75d64ea6c3919a8d9c3769a47c",
+  "sizeBytes": 23905725,
+  "releaseNotes": "A precision refinement bringing calmer glass clarity, expressive artwork motifs, and smoother everyday controls.\n\n- Pure Floating Glass & True Shadow: Removed all white glow rings and press flashes from the navigation capsule, added a silky multi-layer pill drop shadow, and clipped every edge strictly to a rounded pill profile.\n- Matching Reader Verse Bar & Female Voices: Rebuilt the verse selection tray in the same floating glass style above the compact bar, prioritized natural female neural voices with a live in-app Voice Picker, and added a shortcut to install HD voices.\n- Circular Search Icon & Fluid Accordions: Restored a true circular resting search button matching the theme toggle, and upgraded Library book expansion to a smooth frame-synced accordion.\n- Focused Reminder Popup & 25 Designer Motifs: Moved the time wheel into a clean popup with a Done button, removed Preview Alert, extended the cold-start emblem reveal to 2.7 seconds, and added botanical, floral, celestial, and architectural line-art designs to Verse Image Studio."
 }
