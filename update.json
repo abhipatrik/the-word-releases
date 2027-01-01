@@ -1,8 +1,8 @@
 {
-  "versionCode": 19,
-  "versionName": "5.0.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.0.0-final.apk",
-  "sha256": "2f5b0af72ebd0b37741eabd2675b6c38eafa711f69d9ecfe189b3b731c40a20d",
-  "sizeBytes": 23893437,
-  "releaseNotes": "Final public release. Luminous glass surfaces and responsive spring feel now flow across cards, buttons, reader controls, switches, and sheets. Both theme switches now honor deliberate touch: tap to gently veil the screen and prompt, or hold and draw halfway across in any direction to pour a living wave into the new theme. Settings now opens a serene half-height Features sheet with Privacy First, a colophon by Abhishek Patrik, and What's New tucked neatly at the top right."
+  "versionCode": 20,
+  "versionName": "5.0.1",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.0.1-final.apk",
+  "sha256": "09eba45e12c72e027358fdc61492cc8afa4d8c3e46872c84beb589088d6d8759",
+  "sizeBytes": 23881149,
+  "releaseNotes": "Restored the calm, classic card, button, switch, dialog, and reader styling from v4.2.0 and returned both Light and Dark theme toggles to instant tap with smooth circular reveal. Kept the floating navigation bar, the Settings Features sheet (with Privacy First, Abhishek Patrik, and top-right What's New), and all stability and security improvements."
 }
