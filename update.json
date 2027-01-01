@@ -1,8 +1,8 @@
 {
-  "versionCode": 17,
-  "versionName": "4.1.1",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v4.1.1-final.apk",
-  "sha256": "e3d82137412106ce765891938fdae1cbdabf60696ea14f1d0a550dad95313e5c",
-  "sizeBytes": 23864765,
-  "releaseNotes": "Fixed crash on touching the bottom navigation bar (LiquidGlassNavBar LinearGradient error on Android 17). Improved hardware-accelerated liquid glass droplet rendering."
+  "versionCode": 18,
+  "versionName": "4.2.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v4.2.0-final.apk",
+  "sha256": "a743b8e2164a9601f77bf4486e0f0023903d91f9903754666d21c7db2e1874e5",
+  "sizeBytes": 23877053,
+  "releaseNotes": "Full native port of LastWave v6.0.0 LiquidBottomTabs: live GPU backdrop blur & vibrancy, real AGSL lens refraction & 7-path chromatic aberration, magnified 1.2x accent-tinted droplet icons, inner shadow, 45-degree specular rim lighting, interactive touch glow, and exact DampedDragAnimation 5-spring physics."
 }
