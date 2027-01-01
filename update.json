@@ -1,8 +1,8 @@
 {
-  "versionCode": 24,
-  "versionName": "5.4.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.4.0-final.apk",
-  "sha256": "ed5d438fe57206e7f47a8266a39416403db3b4464e295b515f6722625d644681",
+  "versionCode": 25,
+  "versionName": "5.4.1",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.4.1-final.apk",
+  "sha256": "ef35e689f03c17d682ddd9c9dfd833f0678018d94bce0bc1faa6c396f606333f",
   "sizeBytes": 23905806,
-  "releaseNotes": "Thoughtful refinements across launch choreography, narration quality, reading space, and instant theme response.\n\n- Shape-by-Shape Opening: Watch the sanctuary emblem frame, open-book contours, scripture lines, and every letter of The Word trace and fill themselves cleanly in 1.7 seconds.\n- Full-Screen Reader & Labeled Selection Bar: Removed the top reading progress strip for an uninterrupted page, and displayed clear text labels beneath all five icons on the verse selection capsule.\n- Natural HD Default Voices: Automatically narrates English passages in a natural UK female voice and Hindi passages in a natural India voice with seamless offline fallback and no extra picker clutter.\n- Instant Settings Theme & Clean Colophon: Matched Settings Dark/Light toggle speed instantly to Home, simplified the version change label, added the Developer Details colophon at the foot of Settings, and trimmed image share captions to the verse reference alone.\n- Hardened Network Security: Added explicit encrypted-only network security configuration trusting system certificates exclusively."
+  "releaseNotes": "Further decluttered the Home sanctuary and focused Bible version switching.\n\n- Clean Verse of the Day: Removed the subtitle label, version pill, and image button from the Home Verse of the Day card for serene reading focus.\n- Focused Version Switching: Bible version selection now lives solely in Settings and the Reader floating navigation bar."
 }
