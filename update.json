@@ -1,8 +1,8 @@
 {
-  "versionCode": 20,
-  "versionName": "5.0.1",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.0.1-final.apk",
-  "sha256": "09eba45e12c72e027358fdc61492cc8afa4d8c3e46872c84beb589088d6d8759",
-  "sizeBytes": 23881149,
-  "releaseNotes": "Restored the calm, classic card, button, switch, dialog, and reader styling from v4.2.0 and returned both Light and Dark theme toggles to instant tap with smooth circular reveal. Kept the floating navigation bar, the Settings Features sheet (with Privacy First, Abhishek Patrik, and top-right What's New), and all stability and security improvements."
+  "versionCode": 21,
+  "versionName": "5.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.1.0-final.apk",
+  "sha256": "8eaacba2b8de1c9922e5339d7f840579d3788aba3587adb6086fa7fd86b96957",
+  "sizeBytes": 23897533,
+  "releaseNotes": "A deep polish pass focused on quieter focus, tactile grace, and effortless motion.\n\n- Animated Opening & Seamless Transitions: Cold launches now open with a composed emblem-to-wordmark reveal, filter pills smoothly glide cards into place without flicker, and progress bars remain steady through theme changes.\n- Compact Reader Capsule & Natural Narration: Moved typography, Play/Pause, and translation into a slim three-icon floating bar with a cleaner verse selection tray above it and warmer, breath-paced voice narration using the finest local voice on your device.\n- Navigation Bar Refinement: Active-only labels, softer reflections, a lifted subtle shadow, continuous horizontal scrubbing even above the bar, instant dark-theme backdrop softening, and circular resting search buttons.\n- Custom Reminder Time & Textured Verse Art: Set your Daily Verse hour with a non-looping vertical wheel picker, enjoy quieter notification copy, richer tactile haptics, and five minimal paper and light textures inside Verse Image Studio."
 }
