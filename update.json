@@ -1,8 +1,8 @@
 {
-  "versionCode": 23,
-  "versionName": "5.3.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.3.0-final.apk",
-  "sha256": "5412ba093283af0655b4ac176008b2d0d06585605c45953d756a1842f01a353c",
-  "sizeBytes": 23905725,
-  "releaseNotes": "Stripped away every visual distraction for ultra-clean floating surfaces, smoother reveals, and automatic speech detection.\n\n- Shadowless Navigation Bars: Removed drop shadows, touch shadows, and inner press darkening across every floating capsule for crisp, pure translucency.\n- Clean Reader Controls & Auto-Language Narration: Verse selection now opens directly on the first action, extra narration voice buttons were removed, and reading automatically detects the passage script and language.\n- Clean Book Accordions & 1.7s Opening: Eliminated the dark ripple flash during Library book expansion and tuned the cold-start emblem reveal to a crisp 1.7 seconds."
+  "versionCode": 24,
+  "versionName": "5.4.0",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.4.0-final.apk",
+  "sha256": "ed5d438fe57206e7f47a8266a39416403db3b4464e295b515f6722625d644681",
+  "sizeBytes": 23905806,
+  "releaseNotes": "Thoughtful refinements across launch choreography, narration quality, reading space, and instant theme response.\n\n- Shape-by-Shape Opening: Watch the sanctuary emblem frame, open-book contours, scripture lines, and every letter of The Word trace and fill themselves cleanly in 1.7 seconds.\n- Full-Screen Reader & Labeled Selection Bar: Removed the top reading progress strip for an uninterrupted page, and displayed clear text labels beneath all five icons on the verse selection capsule.\n- Natural HD Default Voices: Automatically narrates English passages in a natural UK female voice and Hindi passages in a natural India voice with seamless offline fallback and no extra picker clutter.\n- Instant Settings Theme & Clean Colophon: Matched Settings Dark/Light toggle speed instantly to Home, simplified the version change label, added the Developer Details colophon at the foot of Settings, and trimmed image share captions to the verse reference alone.\n- Hardened Network Security: Added explicit encrypted-only network security configuration trusting system certificates exclusively."
 }
