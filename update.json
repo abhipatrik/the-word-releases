@@ -1,8 +1,8 @@
 {
-  "versionCode": 28,
-  "versionName": "5.5.2",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.2-final.apk",
-  "sha256": "617ed4d0d5cc8461d839aee4bef27b6f593dd8793a01f450c2fe24d1120a2d8c",
+  "versionCode": 29,
+  "versionName": "5.5.3",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.3-final.apk",
+  "sha256": "bd2c9434a8fa0e80db436e1c3182eaaa1d8790f92e5809d6e14062ce3dc0411c",
   "sizeBytes": 24356366,
-  "releaseNotes": "Refined transitions, direct email delivery for requests and feedback, upgraded button animations, and balanced spacing throughout.\n\n- Depth Focus Transitions: Replaced circular reveals on Setup's Land to the App and Cross-Reference Go buttons with silky, flicker-free Depth Focus transitions.\n- Direct Prayer & Feedback Delivery: Requests and feedback now deliver directly to the developer inbox with an animated Submitted button and optional email fallback.\n- Upgraded Pay & Action Buttons: Added high-contrast animated orbital arrow and stroke-drawn check badges next to Opening and Submitted states.\n- Smooth Accent Switching & Resume: Accent palette changes now cross-fade seamlessly without blinking while keeping your scroll position.\n- Balanced Colophon & Book Counts: Symmetrically balanced Developer Details spacing in Settings and added live book counts to Old and New Testament Library filters."
+  "releaseNotes": "Refined reader navigation symmetry, cleaner form autofill styling, and edge-to-edge Library filters.\n\n- Reverse Depth Focus Return: Tapping the floating Return pill now plays the exact mirror Depth Focus transition back to your original passage and scroll position.\n- Clean Autofill Styling: Removed the harsh yellow sharp-cornered autofill highlight so form inputs retain their rounded editorial styling.\n- Single-Row Library Filters: All three filter pills (All, Old, New) with live book counts now fit cleanly across one screen with no horizontal scrolling.\n- Upgraded Request Relay Support: Prepared direct HTTPS form delivery for modern form-encoded endpoints with an optional email fallback."
 }
