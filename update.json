@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "5.5.4",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.4-final.apk",
-  "sha256": "0d077c91570e25da162e4633e72e44c83ddae8918375eae41d2d231a62d97c5d",
-  "sizeBytes": 24356366,
-  "releaseNotes": "Activated direct prayer request and feedback delivery and restored full Testament titles in a single row.\n\n- Live Prayer & Feedback Submissions: Connected direct HTTPS form delivery with full field mapping, spam protection, and animated Submitted confirmation.\n- Full-Title Single-Row Filters: All · 66, Old Testament · 39, and New Testament · 27 now display in full across one screen with proportionally balanced widths and zero scrolling."
+  "versionCode": 31,
+  "versionName": "5.5.5",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.5-final.apk",
+  "sha256": "2f27e25e2a696b7f2538cfab5d6a7cc68be4dd82540080c656e1230d3e7e35b2",
+  "sizeBytes": 24360462,
+  "releaseNotes": "Expanded support to older and entry-level Android devices and refined form autofill behavior.\n\n- Wider Android Compatibility: Lowered minimum requirement to Android 5.0+ with universal packaging, automatic storage placement, and compatible notification and installer handling.\n- Complete Autofill Fix: Extended transparent autofill highlight styling across Android 8.1 through Android 17 so form inputs retain their clean rounded appearance."
 }
