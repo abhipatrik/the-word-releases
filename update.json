@@ -1,8 +1,8 @@
 {
-  "versionCode": 32,
-  "versionName": "5.5.6",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.6-final.apk",
-  "sha256": "9ecd945c47fef76ec8ed1c7058edaf3dc823514b7a87a53dfef749b34d0a7d2c",
-  "sizeBytes": 24364558,
-  "releaseNotes": "Added reliable payment alternatives alongside direct UPI app launch to eliminate bank-limit errors.\n\n- Live UPI QR Code Card: Automatically generates a crisp scannable QR code for the exact chosen amount with one-tap Save QR to Gallery for scanning inside any UPI app.\n- Copy UPI ID & Manual Confirmation: Copy the developer UPI ID with one tap, pay safely in your preferred app, and confirm to receive your printable editorial receipt.\n- Direct App Launch Preserved: All installed UPI app buttons remain available right below in one clean screen."
+  "versionCode": 33,
+  "versionName": "5.5.7",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.7-final.apk",
+  "sha256": "c196bce5282d2dd287e4e4c3e2a4106bd4d4da4982c0f838684b66f63556d7f7",
+  "sizeBytes": 24360462,
+  "releaseNotes": "Aligned the background update engine with a lighter permission profile and unified the receipt Save button with the Pay button.\n\n- Lighter Update Engine: Moved update downloads to scheduled background jobs, removed unnecessary foreground service, boot, and payment-app query entries, and cleared update alerts automatically after installing.\n- Unified Save Receipt Button: Replaced the raised Save button on the receipt screen with the exact same flat gradient, conic sheen, and animated check morph used on the Pay button."
 }
