@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "5.5.3",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.3-final.apk",
-  "sha256": "bd2c9434a8fa0e80db436e1c3182eaaa1d8790f92e5809d6e14062ce3dc0411c",
+  "versionCode": 30,
+  "versionName": "5.5.4",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.4-final.apk",
+  "sha256": "0d077c91570e25da162e4633e72e44c83ddae8918375eae41d2d231a62d97c5d",
   "sizeBytes": 24356366,
-  "releaseNotes": "Refined reader navigation symmetry, cleaner form autofill styling, and edge-to-edge Library filters.\n\n- Reverse Depth Focus Return: Tapping the floating Return pill now plays the exact mirror Depth Focus transition back to your original passage and scroll position.\n- Clean Autofill Styling: Removed the harsh yellow sharp-cornered autofill highlight so form inputs retain their rounded editorial styling.\n- Single-Row Library Filters: All three filter pills (All, Old, New) with live book counts now fit cleanly across one screen with no horizontal scrolling.\n- Upgraded Request Relay Support: Prepared direct HTTPS form delivery for modern form-encoded endpoints with an optional email fallback."
+  "releaseNotes": "Activated direct prayer request and feedback delivery and restored full Testament titles in a single row.\n\n- Live Prayer & Feedback Submissions: Connected direct HTTPS form delivery with full field mapping, spam protection, and animated Submitted confirmation.\n- Full-Title Single-Row Filters: All · 66, Old Testament · 39, and New Testament · 27 now display in full across one screen with proportionally balanced widths and zero scrolling."
 }
