@@ -1,8 +1,8 @@
 {
-  "versionCode": 27,
-  "versionName": "5.5.1",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.1-final.apk",
-  "sha256": "8bb33fb785d096d3538e62f1f40be4e1cdaca16415bdc0abf7b633b6d5c66f14",
-  "sizeBytes": 24348174,
-  "releaseNotes": "Focused fixes for flicker-free circular reveals, three-button navigation spacing, scrollable update notes, and sharper typography.\n\n- Live Zero-Blink Circular Reveals: Both Setup's Land to the App button and the Cross-Reference Go arrow now expand smoothly from the button in your accent color, revealing the live destination screen directly inside the opening circle.\n- Three-Button Navigation Clearance: Settings now scrolls comfortably past the floating navigation bar on devices using three-button system navigation so Developer Details are always fully visible.\n- Pinned Update Dialog Actions: Long release notes now scroll inside a dedicated pane so Later and Update Now remain clearly visible at all times.\n- Sharp Popup Headings & Premium Dropdowns: Restored top ascender padding in cross-reference popups, aligned dropdown chevrons cleanly to the far right edge, and formatted the Support entry across two balanced lines."
+  "versionCode": 28,
+  "versionName": "5.5.2",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.2-final.apk",
+  "sha256": "617ed4d0d5cc8461d839aee4bef27b6f593dd8793a01f450c2fe24d1120a2d8c",
+  "sizeBytes": 24356366,
+  "releaseNotes": "Refined transitions, direct email delivery for requests and feedback, upgraded button animations, and balanced spacing throughout.\n\n- Depth Focus Transitions: Replaced circular reveals on Setup's Land to the App and Cross-Reference Go buttons with silky, flicker-free Depth Focus transitions.\n- Direct Prayer & Feedback Delivery: Requests and feedback now deliver directly to the developer inbox with an animated Submitted button and optional email fallback.\n- Upgraded Pay & Action Buttons: Added high-contrast animated orbital arrow and stroke-drawn check badges next to Opening and Submitted states.\n- Smooth Accent Switching & Resume: Accent palette changes now cross-fade seamlessly without blinking while keeping your scroll position.\n- Balanced Colophon & Book Counts: Symmetrically balanced Developer Details spacing in Settings and added live book counts to Old and New Testament Library filters."
 }
