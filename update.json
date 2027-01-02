@@ -1,8 +1,8 @@
 {
-  "versionCode": 26,
-  "versionName": "5.5.0",
-  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.0-final.apk",
-  "sha256": "3d1c18719d1f5c4a80661a087ffdfe7cd02a9c589d301dba42640183b98abd35",
+  "versionCode": 27,
+  "versionName": "5.5.1",
+  "apkUrl": "https://raw.githubusercontent.com/abhipatrik/the-word-releases/main/releases/The-Word-v5.5.1-final.apk",
+  "sha256": "8bb33fb785d096d3538e62f1f40be4e1cdaca16415bdc0abf7b633b6d5c66f14",
   "sizeBytes": 24348174,
-  "releaseNotes": "Our largest update bringing thoughtful onboarding, script-matched book names, invisible cross-reference previews, community requests, and development support.\n\n- Localized Book Names Everywhere: Selecting Hindi now displays all sixty-six book titles in Devanagari across Home, Library, Search, Reader, and notifications; English editions display English titles.\n- Invisible Cross-Reference Previews: Tap any trailing bracket reference in Hindi or English editions to preview the verse in a calm popup with close and circular-reveal Go controls, plus a floating Return pill back to your reading spot.\n- Reader Theme Toggle & Samsung Hindi Speech: Added the matching circular Light/Dark reveal button at the top right of Reader and improved Hindi narration compatibility across Samsung phones.\n- First-Time Guided Setup: Fresh installs greet readers with a serene five-screen setup for name, theme, accent palette, and Bible edition, landing into Home with a circular reveal.\n- Submit Request & Support Flow: Added Prayer Request and Feedback forms in Settings, a gentle monthly exit feedback prompt, latest download link in shared verse image captions, and a complete Support flow with animated thermal receipts."
+  "releaseNotes": "Focused fixes for flicker-free circular reveals, three-button navigation spacing, scrollable update notes, and sharper typography.\n\n- Live Zero-Blink Circular Reveals: Both Setup's Land to the App button and the Cross-Reference Go arrow now expand smoothly from the button in your accent color, revealing the live destination screen directly inside the opening circle.\n- Three-Button Navigation Clearance: Settings now scrolls comfortably past the floating navigation bar on devices using three-button system navigation so Developer Details are always fully visible.\n- Pinned Update Dialog Actions: Long release notes now scroll inside a dedicated pane so Later and Update Now remain clearly visible at all times.\n- Sharp Popup Headings & Premium Dropdowns: Restored top ascender padding in cross-reference popups, aligned dropdown chevrons cleanly to the far right edge, and formatted the Support entry across two balanced lines."
 }
